@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f1a,45:1b2a49,100:c9922e&height=240&section=header&text=Abdelrahman%20%C2%B7%20AshenBeast&fontSize=44&fontColor=ffe9a8&fontAlignY=38&animation=fadeIn&desc=%E2%98%81%EF%B8%8F%20Computer%20Engineer%20%C2%B7%20Embedded%20%C2%B7%20Indie%20Game%20Dev%20%C2%B7%20Builder%20%E2%98%81%EF%B8%8F&descAlignY=60&descSize=16" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=F2C94C&center=true&vCenter=true&width=760&lines=%F0%9F%9B%A4%EF%B8%8F+A+journey+of+a+thousand+commits...;%F0%9F%8E%AE+Indie+game+developer+%7C+Unity+%26+C%23;%F0%9F%94%8C+Embedded+systems+%7C+AVR+%26+IoT;%F0%9F%8E%93+Computer+Engineering%2C+Class+of+2027;%F0%9F%A4%9D+Open+to+internships+%26+collabs" alt="Typing SVG" />
+<img src="assets/hero.svg" alt="Abdelrahman · AshenBeast: Computer Engineer, Game Developer, Backend Developer" width="100%"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=F2C94C&center=true&vCenter=true&width=760&lines=%F0%9F%9B%A4%EF%B8%8F+A+journey+of+a+thousand+commits...;%F0%9F%8E%AE+Game+developer+%7C+Unity+%26+C%23;%F0%9F%96%A5%EF%B8%8F+Backend+developer+%7C+.NET+%26+SQL+Server;%F0%9F%8E%93+4th-year+Computer+Engineering+%7C+Class+of+2027;%F0%9F%A4%9D+Open+to+internships+%26+collabs" alt="Typing SVG" />
+
+<br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ash3nBeast-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ash3nBeast)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
@@ -14,57 +16,56 @@
 
 </div>
 
-```text
- ☁️        ☁️☁️              ☁️
-      ☁️☁️☁️☁️     ☁️☁️         ☁️☁️
- ══════════════════╪══════════════════   ← golden staff
-```
+<img src="assets/staff-divider.svg" width="100%"/>
 
 ## 🏯 About the Traveler
 
 ```js
 const traveler = {
-  name:      "Abdelrahman",
-  alias:     "AshenBeast",
-  path:      "Computer Engineering @ High Institute of Engineering & Technology, Beheira",
-  year:      "3rd year · Class of 2027",
-  base:      "Egypt 🇪🇬",
-  crafts:    ["Embedded Systems", "Indie Games", "Freelance Development"],
-  quest:     "Basmati (بصمتي), a graduation project to make carbon footprints visible 🌱",
-  seeking:   ["Internships", "Collaborations", "Open-source adventures"]
+  name:    "Abdelrahman",
+  alias:   "AshenBeast",
+  path:    "Computer Engineering @ High Institute of Engineering & Technology, Beheira",
+  year:    "4th year · Class of 2027",
+  base:    "Egypt 🇪🇬",
+  crafts:  ["Game Development", "Backend Development"],
+  quest:   "EcoVision, my graduation project, making carbon footprints visible 🌱",
+  seeking: ["Internships", "Collaborations", "Open-source adventures"]
 };
 ```
 
----
+<img src="assets/staff-divider.svg" width="100%"/>
 
-## 🥢 The Craft: Skills & Transformations
+## ☁️ The Craft: Skills & Transformations
 
 > *Seventy-two transformations is a lot, so here are the ones I actually use.*
 
 <div align="center">
 
-**🔌 Embedded & Hardware**
+**💻 Languages**
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![AVR](https://img.shields.io/badge/AVR_ATmega32A-E01F27?style=for-the-badge&logo=microchip&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-0A9396?style=for-the-badge&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
 **🎮 Game Development**
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
-**🌐 Web & Tools**
+**🖥️ Backend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**🧰 Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
----
+<img src="assets/staff-divider.svg" width="100%"/>
 
 ## 🏆 Featured Projects
 
@@ -72,15 +73,15 @@ const traveler = {
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 Basmati (بصمتي)
+### 🌱 EcoVision
 *Graduation project*
 
-A daily carbon-footprint app paired with an IoT floor energy monitor, backed by a grant proposal.
+A daily carbon-footprint app paired with an energy-monitoring system, backed by a grant proposal.
 
-**Stack:** Mobile app · IoT · Embedded
+**Stack:** App · IoT · AI · Backend
 [🔗 Repo](https://github.com/Ash3nBeast/YOUR-REPO) · [📸 Demo](#)
 
-<!-- ![Basmati screenshot](assets/basmati.png) -->
+<!-- ![EcoVision screenshot](assets/ecovision.png) -->
 
 </td>
 <td width="50%" valign="top">
@@ -113,32 +114,29 @@ Original art, smooth controls and endless slides, built in Unity.
 </td>
 <td width="50%" valign="top">
 
-### 🕹️ Tic-Tac-Toe on ATmega32A
-*Bare-metal embedded game*
+### 🧭 More Adventures
+*Everything else I've built*
 
-A tic-tac-toe game running on an AVR microcontroller with a TFT display.
+Smaller games, backend experiments and coursework live on my profile.
 
-**Stack:** C · AVR · TFT
-[🔗 Repo](https://github.com/Ash3nBeast/YOUR-REPO) · [📸 Demo](#)
-
-<!-- ![Tic-Tac-Toe on hardware](assets/tictactoe.gif) -->
+[📂 Browse all repositories](https://github.com/Ash3nBeast?tab=repositories)
 
 </td>
 </tr>
 </table>
 
----
+<img src="assets/staff-divider.svg" width="100%"/>
 
 ## 🎓 Education & Certificates
 
 | | |
 |:--|:--|
-| 🏫 **B.Sc. Computer Engineering** | High Institute of Engineering and Technology, Beheira · Expected 2027 |
+| 🏫 **B.Sc. Computer Engineering** | High Institute of Engineering and Technology, Beheira · 4th year · Expected 2027 |
 | 🏅 **DEPI Program** | Digital Egypt Pioneers Initiative: Inventory Management System graduation project |
 | 📜 **Certificate 1** | YOUR-CERTIFICATE · ISSUER · YEAR · [Verify](#) |
 | 📜 **Certificate 2** | YOUR-CERTIFICATE · ISSUER · YEAR · [Verify](#) |
 
----
+<img src="assets/staff-divider.svg" width="100%"/>
 
 ## 📊 Journey Stats
 
@@ -155,27 +153,14 @@ A tic-tac-toe game running on an AVR microcontroller with a TFT display.
 
 </div>
 
----
+<img src="assets/staff-divider.svg" width="100%"/>
 
 ## 🌱 Currently on the Road
 
-- 🔭 Building **Basmati (بصمتي)**, an app plus IoT energy monitor
-- 📚 Finishing my third year of Computer Engineering
-- 🎮 Polishing games for itch.io
-- 🤝 Looking for internships and collaborations
-
----
-
 <div align="center">
-
-```text
- ══════════════════╪══════════════════
-      ☁️☁️☁️     ☁️☁️☁️☁️      ☁️☁️
-   ☁️      ☁️☁️          ☁️☁️☁️
-```
-
-### ⭐ Enjoyed the journey? Leave a star on a repo!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9922e,45:1b2a49,100:0b0f1a&height=120&section=footer" width="100%"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=%F0%9F%94%AD+Building+EcoVision+(my+graduation+project);%F0%9F%93%9A+Finishing+my+4th+year+of+Computer+Engineering;%F0%9F%8E%AE+Polishing+games+for+itch.io;%F0%9F%96%A5%EF%B8%8F+Sharpening+my+.NET+%26+SQL+backend+skills;%F0%9F%A4%9D+Looking+for+internships+and+collaborations" alt="Currently" />
 </div>
+
+<br/>
+
+<img src="assets/footer-nimbus.svg" width="100%"/>
