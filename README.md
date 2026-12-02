@@ -9,8 +9,8 @@
 <br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ash3nBeast-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ash3nBeast)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![itch.io](https://img.shields.io/badge/itch.io-Play%20My%20Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://YOUR-NAME.itch.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/abdelrahman-ahmed-dotnet-dev)
+[![itch.io](https://img.shields.io/badge/itch.io-Play%20My%20Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://ash3nbeast.itch.io)
 
 ![Views](https://komarev.com/ghpvc/?username=Ash3nBeast&label=Travelers%20Passed%20By&color=c9922e&style=flat-square)
 
